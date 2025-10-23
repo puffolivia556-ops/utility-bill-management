@@ -1,1 +1,3 @@
 # Utility Bill Management
+
+Smart contract system that enables utility bill management service providers to track multi-location accounts, process invoices, and identify cost optimization opportunities. Companies create accounts for each service location, process incoming invoices with automated payment tracking, and run rate verification against contracted pricing to catch billing errors. The budget tracking function compares actual spending against allocated budgets with variance calculations, while the optimization module identifies potential savings opportunities. Built with real-world utility management workflows in mind where companies manage hundreds of accounts across different providers.
